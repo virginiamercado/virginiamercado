@@ -24,7 +24,7 @@ Most of my professional work lives in private repositories, so this profile is w
 ![Testing Library](https://img.shields.io/badge/Testing_Library-E33332?logo=testinglibrary&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)
 
-Design systems · SSR · REST · Firebase · React Native
+Design systems · SSR · REST · Firebase
 
 ### 📫 Let's talk
 [LinkedIn](https://www.linkedin.com/in/virginia-mercado-developer) · Open to remote Frontend roles
