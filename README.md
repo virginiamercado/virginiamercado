@@ -6,11 +6,9 @@ I'm a Frontend Engineer with 5 years of experience building React and Next.js ap
 clients in e-learning, fintech, cloud services and media: design systems, SSR and GraphQL,
 with a focus on interfaces that are accessible, fast and easy to maintain.
 
-Most of my professional work lives in private repositories, so this profile is where I build in public. 🚧
-
 ### 🔭 Right now
-- 🧠 Studying Python and machine learning
-- 🤝 Mentoring junior developers and teaching girls to code
+- 🧠 Building my portfolio.
+
 
 ### 🛠️ Stack
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
